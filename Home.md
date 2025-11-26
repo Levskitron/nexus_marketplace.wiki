@@ -1,39 +1,39 @@
-# **Nexus Marketplace — Wiki Home**
+# 🏠 Nexus Marketplace Wiki
 
-Welcome to the Nexus Marketplace Wiki, the central hub for documentation, development notes, and project guidance for the HND Professional Practice in Software Development final project.
+Welcome to the official documentation for the **Nexus Marketplace** project!
 
-The Nexus Marketplace is a full-stack web application designed to simulate a modern PC parts and gaming storefront. Users can browse, buy, and sell hardware and games, as well as request build services such as repairs, custom prebuilts, upgrades, and hardware consultations.
+This application is a full-stack web marketplace designed for the PC hardware and gaming community, developed as the final project for the HND Professional Practice in Software Development module.
 
-This wiki provides detailed information, covering everything from the system architecture to setup instructions and team roles.
+---
 
-## 📖 What You’ll Find in This Wiki
+## 🎯 Project Overview
 
-This wiki is structured into clear sections to help you navigate the project efficiently:
+The Nexus Marketplace is built to be the central hub for enthusiasts to manage all aspects of their PC and gaming needs.
 
-### 📂 Project Overview
+### Key Functionalities
 
-A high-level explanation of the Nexus Marketplace, including goals, features, and development context.
+The platform allows users to:
 
-### 👥 Team
+* **Trade:** Buy and sell new and used PC parts easily.
+* **Shop:** Browse and purchase games and essential accessories.
+* **Service:** Request professional PC build and maintenance services, including custom prebuilts, repairs, and consultation.
 
-Profiles of each team member, including their roles, responsibilities, and contributions to the project.
+---
 
-### 🛠️ Tech Stack
+## 🚀 Getting Started
 
-A breakdown of the technologies used across the frontend, backend, and development environment.
+If you are looking to run the application locally, start here:
 
-### 🏗️ Architecture & Structure
+* **[Installation & Running Locally](Installation%20&%20Running%20Locally)**: A step-by-step guide on setting up the environment and launching the application.
+* **[Tech Stack](Tech%20Stack)**: See the foundational technologies used (Python, Flask, SQLite, Jinja2).
 
-Documentation of the project’s folder layout, blueprints, templates, and overall system design.
+## 🗺️ Explore the Project
 
-### 💻 Installation & Running the Project
+Navigate through the following pages to get a deep understanding of the Nexus Marketplace:
 
-Step-by-step instructions on setting up the development environment, installing dependencies, and running the application locally.
-
-### 📝 Development Guidelines
-
-Information on coding conventions, workflow practices, GitHub procedures, and collaborative standards followed by the team.
-
-### 📜 Licensing
-
-Summary of the PolyForm Noncommercial License used by the project and what it permits or restricts.
+| Wiki Page | Description |
+| :--- | :--- |
+| **[Features & Scope](Features%20&%20Scope)** | A detailed breakdown of all user-facing functionalities and services offered. |
+| **[Project Structure](Project%20Structure)** | An explanation of the repository file layout and the purpose of key Flask components (blueprints, models, templates). |
+| **[Team & Roles](Team%20&%20Roles)** | Meet the five-member development team and see their primary responsibilities. |
+| **[License](License%20&%20Contribution%20Guidelines)** | Review the **PolyForm Noncommercial License 1.0.0** |
