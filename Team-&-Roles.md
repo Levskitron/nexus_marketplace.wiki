@@ -35,4 +35,6 @@ The team brought together skills in backend engineering, frontend development, U
 - **Imdad:** Home page design + majority of site wireframes  
 - **Nathan:** About page development  
 
-These contributions ensured a cohesive, responsive, and user-friendly front-end across the entire application.
+---
+
+Information up to date as of 26/11/2025
