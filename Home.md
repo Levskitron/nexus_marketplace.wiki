@@ -36,4 +36,4 @@ Navigate through the following pages to get a deep understanding of the Nexus Ma
 | **[Features & Scope](Features%20&%20Scope)** | A detailed breakdown of all user-facing functionalities and services offered. |
 | **[Project Structure](Project%20Structure)** | An explanation of the repository file layout and the purpose of key Flask components (blueprints, models, templates). |
 | **[Team & Roles](Team%20&%20Roles)** | Meet the five-member development team and see their primary responsibilities. |
-| **[License](License%20&%20Contribution%20Guidelines)** | Review the **PolyForm Noncommercial License 1.0.0** |
+| **[License](License)** | Review the **PolyForm Noncommercial License 1.0.0** |
