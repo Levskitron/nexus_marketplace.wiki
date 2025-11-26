@@ -25,9 +25,10 @@ The platform allows users to:
 ## 🚀 Getting Started
 
 If you are looking to run the application locally, start here:
-
-* **[Installation & Running Locally](Installation%20&%20Running%20Locally)**: A step-by-step guide on setting up the environment and launching the application.
-* **[Tech Stack](Tech%20Stack)**: See the foundational technologies used (Python, Flask, SQLite, Jinja2).
+| Wiki Page | Description |
+| :--- | :--- |
+| **[Installation & Running Locally](Installation%20&%20Running%20Locally)** | A step-by-step guide on setting up the environment and launching the application. |
+| **[Tech Stack](Tech%20Stack)** | See the foundational technologies used (Python, Flask, SQLite, Jinja2). |
 
 ## 🗺️ Explore the Project
 
