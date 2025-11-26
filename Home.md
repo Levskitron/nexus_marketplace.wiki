@@ -4,7 +4,7 @@ Welcome to the official wiki for the **Nexus Marketplace** project!
 
 This application is a full-stack web marketplace designed for the PC hardware and gaming community, developed as the final project for the HND Professional Practice in Software Development module.
 
-This wiki does not serve as a replacement for our documentation, but simply as a more intuitive and easy to understand breakdown of the entire project within the repository itself.
+⚠️ Note: This wiki does not serve as a replacement for our documentation, but simply as a more intuitive and easy to understand breakdown of the entire project within the repository itself.
 
 ---
 
