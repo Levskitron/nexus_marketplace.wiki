@@ -90,8 +90,10 @@ Templates are organized by their respective Blueprints. The initial HTML structu
 | `shop/services/repair_upgrade.html` | Repair/Upgrade | ⏳ |  |
 
 ## 🗺️ Sitemap 
+Click on the sitemap to enlarge it to full resolution.
 <a href="https://github.com/user-attachments/assets/edad3b0b-94dd-4396-8dfa-357fdb2e0a4e" target="_blank">
     <img src="https://github.com/user-attachments/assets/edad3b0b-94dd-4396-8dfa-357fdb2e0a4e" 
          alt="Nexus Marketplace Sitemap (Click to view full size)" 
          style="max-width: 100%; height: auto; display: block; margin: 0 auto;" />
 </a>
+Last updated on 26/11/2025.
