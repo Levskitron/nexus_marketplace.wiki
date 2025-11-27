@@ -40,3 +40,4 @@ Navigate through the following pages to get a deep understanding of the Nexus Ma
 | **[Project Structure](Project%20Structure)** | An explanation of the repository file layout and the purpose of key Flask components (blueprints, models, templates). |
 | **[Team & Roles](Team%20&%20Roles)** | Meet the five-member development team and see their primary responsibilities. |
 | **[License](License)** | Review the **PolyForm Noncommercial License 1.0.0** |
+| **[Current Progress](Current%20Progress)** | An overview of the progress of the project so far. |
