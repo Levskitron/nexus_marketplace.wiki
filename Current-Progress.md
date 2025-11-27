@@ -18,22 +18,22 @@ The backend structure and core business logic are primarily handled by **Levi Ma
 
 | File | Component Role | Status | Notes |
 | :--- | :--- | :---: | :--- |
-| `app.py` | Application Entry Point | ✅ | Flask app initialization and Blueprint registration are complete. |
+| `app.py` | Application Entry Point | ✅ |  |
 | `config.py` | Configuration | ⏳ |  |
-| `database.py` | Database Utilities | ✅ | Utility functions for database creation/seeding are ready. |
+| `database.py` | Database Utilities | ✅ |  |
 | `forms.py` | Web Forms | ⏳ |  |
-| `models.py` | Database Schemas | 🚧 | Only users table is defined via SQLAlchemy models. |
+| `models.py` | Database Schemas | 🚧 |  |
 
 ### Blueprints Logic (`blueprints/`)
 
-All routing logic is functional, with further business logic integration ongoing.
+Some routing logic is functional, with further logic integration planned and ongoing.
 
-| Blueprint File | Module | Status | Owner |
+| Blueprint File | Module | Status | Notes |
 | :--- | :--- | :---: | :--- |
-| `auth/routes.py` | Registration/Login | 🚧 | Levi Mair (Backend) |
-| `home/routes.py` | Static Pages | ⏳ | Levi Mair (Backend) |
-| `shop/routes.py` | Marketplace Logic | ⏳ | Levi Mair (Backend) |
-| `account/routes.py` | User Dashboard | ⏳ | Levi Mair (Backend) |
+| `auth/routes.py` | Registration/Login | 🚧 |  |
+| `home/routes.py` | Static Pages | ⏳ |  |
+| `shop/routes.py` | Marketplace Logic | ⏳ |  |
+| `account/routes.py` | User Dashboard | ⏳ |  |
 
 ---
 
@@ -53,38 +53,45 @@ Templates are organized by their respective Blueprints. The initial HTML structu
 
 | Template File | Page Owner | Status | Notes |
 | :--- | :--- | :---: | :--- |
-| `auth/register.html` | Aidan Gibb | 🚧 | Registration and login UI is complete and fully validated. |
+| `auth/register.html` | Aidan Gibb | 🚧 |  |
 
 ### Account Templates (Aidan Gibb & Tristan Duffy)
 
 | Template File | Page Owner | Status | Notes |
 | :--- | :--- | :---: | :--- |
-| `account/account.html` | Aidan Gibb | 🚧 | User profile editing and dashboard structure in progress. |
-| `account/cart.html` | TBD | ⏳ | Cart logic integrated, styling pending assignment. |
-| `account/order_history.html` | TBD | ⏳ | Logic integrated, front-end design pending. |
-| `account/support.html` | Tristan Duffy | 🚧 | Support contact form styled and ready. |
+| `account/account.html` | Aidan Gibb | 🚧 |  |
+| `account/cart.html` | TBD | ⏳ |  |
+| `account/order_history.html` | TBD | ⏳ |  |
+| `account/support.html` | Tristan Duffy | 🚧 |  |
 
 ### Home & Static Pages (Imdad Chaklader & Nathan Morgan)
 
 | Template File | Page Owner | Status | Notes |
 | :--- | :--- | :---: | :--- |
-| `home/home.html` | Imdad Chaklader | 🚧 | Main landing page styling is underway, based on completed wireframes. |
-| `home/about.html` | Nathan Morgan | 🚧 | Content and initial layout complete; minor styling adjustments remain. |
-| `home/contact.html` | TBD | ⏳ | Basic contact form implementation required. |
-| `home/policies.html` | TBD | ⏳ | Static legal text page pending content insertion. |
+| `home/home.html` | Imdad Chaklader | 🚧 |  |
+| `home/about.html` | Nathan Morgan | 🚧 |  |
+| `home/contact.html` | TBD | ⏳ |  |
+| `home/policies.html` | TBD | ⏳ |  |
 
 ### Shop Marketplace Templates (Shop Blueprint)
 
 | Template File | Category | Status | Notes |
 | :--- | :--- | :---: | :--- |
-| `shop/games_accessories/accessories.html` | Accessories | ⏳ | Display grid for accessories pending. |
-| `shop/games_accessories/games.html` | Games | ⏳ | Display grid for games pending. |
-| `shop/pc_parts/cpu.html` | CPU Listings | 🚧 | Basic product card layout established. |
-| `shop/pc_parts/gpu.html` | GPU Listings | 🚧 | Basic product card layout established. |
+| `shop/games_accessories/accessories.html` | Accessories | ⏳ |  |
+| `shop/games_accessories/games.html` | Games | ⏳ |  |
+| `shop/pc_parts/cpu.html` | CPU Listings | ⏳ |  |
+| `shop/pc_parts/gpu.html` | GPU Listings | ⏳ |  |
 | `shop/pc_parts/motherboard.html` | Motherboards | ⏳ | |
 | `shop/pc_parts/power_supplies.html` | PSUs | ⏳ | |
 | `shop/pc_parts/ram.html` | RAM Listings | ⏳ | |
 | `shop/pc_parts/storage.html` | Storage Listings | ⏳ | |
-| `shop/services/consultation.html` | Consultation | ⏳ | Service request form pending. |
-| `shop/services/prebuilt.html` | Prebuilts | ⏳ | Gallery and configuration form pending. |
-| `shop/services/repair_upgrade.html` | Repair/Upgrade | ⏳ | Service request form pending. |
+| `shop/services/consultation.html` | Consultation | ⏳ |  |
+| `shop/services/prebuilt.html` | Prebuilts | ⏳ |  |
+| `shop/services/repair_upgrade.html` | Repair/Upgrade | ⏳ |  |
+
+## 🗺️ Sitemap 
+<a href="https://github.com/user-attachments/assets/edad3b0b-94dd-4396-8dfa-357fdb2e0a4e" target="_blank">
+    <img src="https://github.com/user-attachments/assets/edad3b0b-94dd-4396-8dfa-357fdb2e0a4e" 
+         alt="Nexus Marketplace Sitemap (Click to view full size)" 
+         style="max-width: 100%; height: auto; display: block; margin: 0 auto;" />
+</a>
