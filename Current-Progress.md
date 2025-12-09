@@ -1,99 +1,135 @@
-# 🚧 Current Progress & Status Tracker
+# 📌 Nexus Marketplace — Project Progress & Status Tracker  
+_Updated: 09/12/2025_
 
-This page provides a detailed, file-level status report for all key components of the Nexus Marketplace project.
-
-## 🔑 Status Key
-
-* ✅ **Complete:** Fully implemented, styled, and functional.
-* 🚧 **In Progress:** Implementation started; functionality or styling is partial.
-* ⏳ **Pending:** Scheduled but not yet started.
+This page provides an up-to-date file-level status overview of all components in the **Nexus Marketplace** project.
 
 ---
 
-## ⚙️ Backend Files Status
+# 🔑 Status Key
 
-The backend structure and core business logic are primarily handled by **Levi Mair**.
-
-### Root Directory Files (`nexus_marketplace/`)
-
-| File | Component Role | Status | Notes |
-| :--- | :--- | :---: | :--- |
-| `app.py` | Application Entry Point | ✅ |  |
-| `config.py` | Configuration | ⏳ |  |
-| `database.py` | Database Utilities | ✅ |  |
-| `forms.py` | Web Forms | ⏳ |  |
-| `models.py` | Database Schemas | 🚧 |  |
-
-### Blueprints Logic (`blueprints/`)
-
-Some routing logic is functional, with further logic integration planned and ongoing.
-
-| Blueprint File | Module | Status | Notes |
-| :--- | :--- | :---: | :--- |
-| `auth/routes.py` | Registration/Login | 🚧 |  |
-| `home/routes.py` | Static Pages | ⏳ |  |
-| `shop/routes.py` | Marketplace Logic | ⏳ |  |
-| `account/routes.py` | User Dashboard | ⏳ |  |
+| Icon | Meaning |
+|------|---------|
+| ✅ | Complete — fully implemented & functional |
+| 🚧 | In Progress — partially implemented or needs refinement |
+| ⏳ | Pending — exists but not yet developed |
+| ❌ | Removed — no longer part of the project |
 
 ---
 
-## 🖥️ Frontend Templates Status
+# ⚙️ Backend Status Overview  
+Backend logic, routing, authentication, marketplace features, and database integration are primarily developed by **Levi Mair**.
 
-Templates are organized by their respective Blueprints. The initial HTML structure for all pages was completed by **Levi Mair**, and is now being styled and finalized by the Front-End Developers.
+---
 
-### Core Templates (Levi Mair)
+## 📁 Root Directory Files
 
-| Template File | Role | Status | Notes |
-| :--- | :--- | :---: | :--- |
-| `base.html` | Site-wide Layout | 🚧 |  |
-| `navbar.html` | Site-wide Layout | 🚧 |  |
-| `footer.html` | Site-wide Layout | 🚧 |  |
+| File | Purpose | Status | Notes |
+|------|---------|--------|-------|
+| **app.py** | App entry, blueprint registration | ✅ | Fully operational |
+| **config.py** | Configuration settings | ⏳ | Haven't started |
+| **database.py** | SQLAlchemy initialization | ✅ | Solid and stable |
+| **forms.py** | WTForms declarations | 🚧 | ProductForm + ReviewForm done; CheckoutForm unused |
+| **models.py** | SQLAlchemy ORM models | 🚧 | Fully functional; some tables (tickets, credits, admin_logs) not yet wired |
+| **seed_categories.py** | Seeds DB categories | ✅ | Required by dynamic category system, works fine |
 
-### Authentication Templates (Aidan Gibb)
+---
 
-| Template File | Page Owner | Status | Notes |
-| :--- | :--- | :---: | :--- |
-| `auth/register.html` | Aidan Gibb | 🚧 |  |
+## 📦 Blueprints (Backend Routing)
 
-### Account Templates (Aidan Gibb & Tristan Duffy)
+| Blueprint | Status | Notes |
+|-----------|--------|-------|
+| **auth** | 🚧 | Login/register working; may require polish |
+| **home** | 🚧 | Almost all static/info pages completed (home, about, etc.) |
+| **shop** | 🚧 | Product pages, reviews, search, & category system fully implemented; shop root unused |
+| **account** | 🚧 | Cart, checkout, orders, and account settings working; credits system not yet implemented |
+| **seller** | 🚧 | Dashboard, order management, product CRUD all working |
 
-| Template File | Page Owner | Status | Notes |
-| :--- | :--- | :---: | :--- |
-| `account/account.html` | Aidan Gibb | 🚧 |  |
-| `account/cart.html` | TBD | ⏳ |  |
-| `account/order_history.html` | TBD | ⏳ |  |
-| `account/support.html` | Tristan Duffy | 🚧 |  |
+---
 
-### Home & Static Pages (Imdad Chaklader & Nathan Morgan)
+# 🖥️ Frontend Templates Status  
+HTML skeletons were created by **Levi Mair**, visual styling is being completed by the Front-End team.
 
-| Template File | Page Owner | Status | Notes |
-| :--- | :--- | :---: | :--- |
-| `home/home.html` | Imdad Chaklader | 🚧 |  |
-| `home/about.html` | Nathan Morgan | 🚧 |  |
-| `home/contact.html` | TBD | ⏳ |  |
-| `home/policies.html` | TBD | ⏳ |  |
+---
 
-### Shop Marketplace Templates (Shop Blueprint)
+## 📄 Core Shared Templates
 
-| Template File | Category | Status | Notes |
-| :--- | :--- | :---: | :--- |
-| `shop/games_accessories/accessories.html` | Accessories | ⏳ |  |
-| `shop/games_accessories/games.html` | Games | ⏳ |  |
-| `shop/pc_parts/cpu.html` | CPU Listings | ⏳ |  |
-| `shop/pc_parts/gpu.html` | GPU Listings | ⏳ |  |
-| `shop/pc_parts/motherboard.html` | Motherboards | ⏳ | |
-| `shop/pc_parts/power_supplies.html` | PSUs | ⏳ | |
-| `shop/pc_parts/ram.html` | RAM Listings | ⏳ | |
-| `shop/pc_parts/storage.html` | Storage Listings | ⏳ | |
-| `shop/services/consultation.html` | Consultation | ⏳ |  |
-| `shop/services/prebuilt.html` | Prebuilts | ⏳ |  |
-| `shop/services/repair_upgrade.html` | Repair/Upgrade | ⏳ |  |
+| File | Status | Notes |
+|------|--------|-------|
+| **components/navbar.html** | 🚧 | Mostly complete; adjusted for new category system |
+| **base.html** | ❌ | Removed, each page will have its own HTML |
+| **footer.html** | ❌ | Not implemented |
 
-## 🗺️ Sitemap 
-Click on the sitemap to enlarge it to full resolution.
-<a href="https://github.com/user-attachments/assets/edad3b0b-94dd-4396-8dfa-357fdb2e0a4e" target="_blank">
-    <img src="https://github.com/user-attachments/assets/edad3b0b-94dd-4396-8dfa-357fdb2e0a4e" 
-         alt="Nexus Marketplace Sitemap (Click to view full size)" 
-         style="max-width: 100%; height: auto; display: block; margin: 0 auto;" />
-</a>
-Last updated on 26/11/2025.
+---
+
+## 👤 Authentication (Aidan Gibb)
+
+| Template | Status | Notes |
+|----------|--------|-------|
+| **auth/register.html** | 🚧 | Functional but needs more styling (Azam wants more) |
+
+---
+
+## 🧍 Account Pages (Aidan Gibb & Tristan Duffy)
+
+| Template | Status | Notes |
+|----------|--------|-------|
+| **account/my_account.html** | 🚧 | Core features done; profile images not implemented; credits not displayed |
+| **account/cart.html** | 🚧 | Working cart layout |
+| **account/checkout.html** | 🚧 | Functional checkout; currently uses plain form (no CheckoutForm) |
+| **account/order_history.html** | 🚧 | Almost fully implemented, needs styled |
+| **account/order_confirmation.html** | 🚧 | Almost complete, needs styled |
+| **account/support.html** | 🚧 | Contact form layout done; ticket system not yet implemented |
+
+---
+
+## 🏠 Home & Static Pages (Imdad Chaklader & Nathan Morgan)
+
+| Template | Status | Notes |
+|----------|--------|-------|
+| **home/home.html** | 🚧 | Recommender + trending working |
+| **home/about.html** | 🚧 | Newly rewritten & complete, just needs styled |
+| **home/contact.html** | ⏳ | Not implemented |
+| **home/policies.html** | ⏳ | Not implemented |
+| **home/our_story.html** | ⏳ | Redundant, might be removed. |
+
+---
+
+## 🛒 Seller Templates (Seller Dashboard)
+
+| Template | Status |
+|----------|--------|
+| **seller/add_product.html** | 🚧 |
+| **seller/dashboard.html** | 🚧 |
+| **seller/edit_product.html** | 🚧 |
+| **seller/my_products.html** | 🚧 |
+| **seller/orders.html** | 🚧 |
+
+(Functional backend; frontend styling pending.)
+
+---
+
+## 🏷️ Shop Templates (Dynamic Marketplace)
+
+Old per-category templates have been **removed** in favour of the new dynamic category system.
+
+| Template | Status | Notes |
+|----------|--------|-------|
+| **shop/product_page.html** | 🚧 | Fully functional product display + reviews |
+| **shop/category_page.html** | 🚧 | Dynamic category listing + pagination |
+| **shop/search_results.html** | 🚧 | Fully implemented search result UI |
+| **shop/shop.html** | ❌ | Removed — no longer used |
+
+Removed templates from repo:  
+❌ shop/pc_parts/*.html  
+❌ shop/games_accessories/*.html  
+❌ shop/services/*.html
+
+---
+
+# 🗂️ Static Assets
+
+| Directory | Status | Notes |
+|-----------|--------|-------|
+| **static/css/** | 🚧 | Frontend team currently styling pages |
+| **static/images/** | 🚧 | Product uploads working; profile images unused |
+| **static/js/** | 🚧 | Only contains `register.js` at the moment |
